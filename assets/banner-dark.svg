@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 200" width="900" height="200" role="img" aria-label="Hugo Pello — AI-powered software, LLMs, RAG, Agents and Mobile">
+  <defs>
+    <linearGradient id="bg-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120" />
+      <stop offset="55%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#132238" />
+    </linearGradient>
+    <radialGradient id="glow-dark" cx="78%" cy="48%" r="42%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.16" />
+      <stop offset="60%" stop-color="#2dd4bf" stop-opacity="0.05" />
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="dots-dark" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#334155" opacity="0.45" />
+    </pattern>
+    <linearGradient id="edge-grad-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#2dd4bf" />
+    </linearGradient>
+    <style>
+      .title { font: 700 42px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #f8fafc; letter-spacing: -0.02em; }
+      .subtitle { font: 500 15.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #cbd5e1; }
+      .meta { font: 400 12.5px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #94a3b8; }
+      .pill-text { font: 600 10.5px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #a7f3d0; letter-spacing: 0.05em; }
+      .edge-base { fill: none; stroke: #334155; stroke-width: 1.5; }
+      .edge-flow { fill: none; stroke: url(#edge-grad-dark); stroke-width: 2; stroke-linecap: round; stroke-dasharray: 18 140; animation: flow 4.2s linear infinite; }
+      .edge-flow-2 { animation-delay: -1.4s; animation-duration: 5s; }
+      .edge-flow-3 { animation-delay: -2.6s; animation-duration: 4.6s; }
+      .pulse-dot { animation: pulse 2.4s ease-in-out infinite; transform-origin: 64px 46px; }
+      .hub-ring { animation: ring 3.6s ease-in-out infinite; transform-origin: 622px 100px; }
+      @keyframes flow {
+        from { stroke-dashoffset: 158; }
+        to { stroke-dashoffset: 0; }
+      }
+      @keyframes pulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.4; }
+      }
+      @keyframes ring {
+        0%, 100% { opacity: 0.35; }
+        50% { opacity: 0.8; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .edge-flow, .pulse-dot, .hub-ring { animation: none; }
+      }
+    </style>
+  </defs>
+
+  <!-- Card background -->
+  <rect x="1" y="1" width="898" height="198" rx="16" fill="url(#bg-dark)" stroke="#1e293b" stroke-width="1.5" />
+  <rect x="1" y="1" width="898" height="198" rx="16" fill="url(#dots-dark)" />
+  <rect x="1" y="1" width="898" height="198" rx="16" fill="url(#glow-dark)" />
+
+  <!-- Status pill -->
+  <rect x="48" y="34" width="236" height="24" rx="12" fill="#064e3b" fill-opacity="0.55" stroke="#10b981" stroke-opacity="0.45" stroke-width="1" />
+  <circle class="pulse-dot" cx="64" cy="46" r="3.5" fill="#34d399" />
+  <text x="76" y="49.5" class="pill-text">OPEN TO INTERNSHIP · FEB 2027</text>
+
+  <!-- Typography -->
+  <text x="48" y="110" class="title">Hugo Pello</text>
+  <text x="48" y="139" class="subtitle">AI-powered software · LLMs · RAG · Agents · Mobile</text>
+  <text x="48" y="165" class="meta">DAM @ U-Tad  //  FastAPI · React · TypeScript · Kotlin · Flutter</text>
+
+  <!-- Minimalist animated graph / agent circuit -->
+  <g>
+    <!-- Base edges -->
+    <path class="edge-base" d="M 622 100 C 668 100, 682 52, 736 52" />
+    <path class="edge-base" d="M 622 100 C 674 100, 696 104, 756 104" />
+    <path class="edge-base" d="M 622 100 C 668 100, 680 150, 730 150" />
+    <path class="edge-base" d="M 736 52 C 776 52, 790 72, 834 72" />
+    <path class="edge-base" d="M 756 104 C 792 104, 796 72, 834 72" />
+    <path class="edge-base" d="M 756 104 C 792 104, 796 134, 830 134" />
+    <path class="edge-base" d="M 730 150 C 774 150, 790 134, 830 134" />
+
+    <!-- Animated flows -->
+    <path class="edge-flow" d="M 622 100 C 668 100, 682 52, 736 52 C 776 52, 790 72, 834 72" />
+    <path class="edge-flow edge-flow-2" d="M 622 100 C 674 100, 696 104, 756 104 C 792 104, 796 134, 830 134" />
+    <path class="edge-flow edge-flow-3" d="M 622 100 C 668 100, 680 150, 730 150 C 774 150, 790 134, 830 134" />
+
+    <!-- Hub node -->
+    <circle class="hub-ring" cx="622" cy="100" r="22" fill="none" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1.2" stroke-dasharray="4 4" />
+    <circle cx="622" cy="100" r="13" fill="#0f172a" stroke="#38bdf8" stroke-width="2" />
+    <circle cx="622" cy="100" r="4.5" fill="#38bdf8" />
+
+    <!-- Mid nodes -->
+    <circle cx="736" cy="52" r="8.5" fill="#0f172a" stroke="#38bdf8" stroke-width="1.8" />
+    <circle cx="736" cy="52" r="2.8" fill="#38bdf8" />
+
+    <circle cx="756" cy="104" r="9.5" fill="#0f172a" stroke="#2dd4bf" stroke-width="1.8" />
+    <circle cx="756" cy="104" r="3" fill="#2dd4bf" />
+
+    <circle cx="730" cy="150" r="8.5" fill="#0f172a" stroke="#818cf8" stroke-width="1.8" />
+    <circle cx="730" cy="150" r="2.8" fill="#818cf8" />
+
+    <!-- Outer nodes -->
+    <circle cx="834" cy="72" r="6.5" fill="#0f172a" stroke="#2dd4bf" stroke-width="1.5" />
+    <circle cx="830" cy="134" r="6.5" fill="#0f172a" stroke="#38bdf8" stroke-width="1.5" />
+  </g>
+</svg>
