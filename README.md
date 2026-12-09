@@ -46,11 +46,17 @@ I build software **end to end** — backend, frontend or mobile, Docker and CI �
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top">
+    <td width="50%" valign="top">
       <h3>📚 <a href="https://github.com/HugoPello/notes-rag">notes-rag</a></h3>
       <p><a href="https://github.com/HugoPello/notes-rag/actions/workflows/ci.yml"><img src="https://github.com/HugoPello/notes-rag/actions/workflows/ci.yml/badge.svg" alt="CI" /></a></p>
       <p><b>Chat with your class notes.</b> A RAG application that answers strictly from your uploaded PDFs, cites exact document and page numbers, and explicitly says <i>"I don't know"</i> when the notes don't cover the question.</p>
       <p><code>Python</code> · <code>FastAPI</code> · <code>ChromaDB</code> · <code>Gemini</code> · <code>Docker</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🎁 <a href="https://github.com/HugoPello/github-wrapped">github-wrapped</a></h3>
+      <p><a href="https://git-wrapped-ashy.vercel.app"><img src="https://img.shields.io/badge/Live_App-1e293b?style=flat&logo=vercel&logoColor=white" alt="Live App" /></a></p>
+      <p><b>Your year on GitHub as an animated 7-slide story.</b> Enter any public handle for contributions, streaks, top languages, favorite repo, 24-hour coding clock, Gemini-powered developer archetype, dynamic Open Graph cards and a downloadable 1080×1920 PNG summary.</p>
+      <p><code>Next.js 16</code> · <code>TypeScript</code> · <code>Tailwind CSS</code> · <code>Framer Motion</code> · <code>GitHub GraphQL</code> · <code>Gemini</code> · <code>Vercel</code></p>
     </td>
   </tr>
 </table>
@@ -80,9 +86,9 @@ I build software **end to end** — backend, frontend or mobile, Docker and CI �
 | Area | Technologies |
 |---|---|
 | **Languages & AI** | Python · Java · Kotlin · TypeScript · JavaScript · SQL · LLMs with tools · Structured outputs · RAG (ChromaDB) · Gemini |
-| **Backend & Data** | FastAPI · REST APIs · Pydantic · SSE · PostgreSQL · MySQL · MariaDB · SQLite |
-| **Frontend & Mobile** | React · Vite · Tailwind CSS · Flutter · Android (Kotlin, Jetpack Compose, Room, WorkManager, MVVM) · Java Swing |
-| **Tooling & Cloud** | Git · Docker · GitHub Actions · AWS · Maven |
+| **Backend & Data** | FastAPI · REST & GraphQL APIs · Pydantic · Zod · SSE · PostgreSQL · MySQL · MariaDB · SQLite |
+| **Frontend & Mobile** | Next.js · React · Vite · Tailwind CSS · Framer Motion · Flutter · Android (Kotlin, Jetpack Compose, Room, WorkManager, MVVM) · Java Swing |
+| **Tooling & Cloud** | Git · Docker · GitHub Actions · Vercel · AWS · Maven |
 
 ---
 
@@ -104,6 +110,7 @@ Construyo software **de principio a fin** — backend, frontend o móvil, Docker
 | 🛰️ **[agent-monitor](https://github.com/HugoPello/agent-monitor)** | Panel en vivo tipo circuito para agentes de IA de varias plataformas (Claude Code, T3 Code, Gemini/Antigravity, OpenCode y más): caras animadas, burbujas de actividad, flujos de subagentes en paralelo, estadísticas de turno, fallos, historial plegado y lanzador en la bandeja de Windows. | `FastAPI` · `hooks` · `SQLite` · `SSE` · `Vanilla JS` · `Docker` |
 | 🧭 **[repo-explainer](https://github.com/HugoPello/repo-explainer)** | Pega una URL de GitHub y explora cómo encaja el código: análisis estático (Python AST, Tree-sitter para JS/TS) que genera un grafo interactivo de dependencias con detección de hubs, visor de código y explicaciones de Gemini basadas en rutas reales. | `Python` · `FastAPI` · `React 19` · `TypeScript` · `Cytoscape.js` · `Gemini` · `Docker` |
 | 📚 **[notes-rag](https://github.com/HugoPello/notes-rag)** | Chatea con tus apuntes: responde solo con tus PDFs, cita documento y página exactos, y dice *"no lo sé"* cuando los apuntes no cubren la pregunta. | `Python` · `FastAPI` · `ChromaDB` · `Gemini` · `Docker` |
+| 🎁 **[github-wrapped](https://github.com/HugoPello/github-wrapped)** <br><sub>[Probar en vivo →](https://git-wrapped-ashy.vercel.app)</sub> | Tu año en GitHub como una historia animada de 7 slides: contribuciones, rachas, lenguajes, repo favorito, reloj horario de commits, arquetipo con humor de Gemini, Open Graph dinámico y tarjeta PNG 1080×1920 descargable. | `Next.js 16` · `TypeScript` · `Tailwind CSS` · `Framer Motion` · `GraphQL` · `Gemini` · `Vercel` |
 
 ### 📱 Móvil y escritorio
 
